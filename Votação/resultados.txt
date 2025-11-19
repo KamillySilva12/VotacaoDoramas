@@ -1,0 +1,1 @@
+a:4:{s:7:"opcao_a";i:0;s:7:"opcao_b";i:1;s:7:"opcao_c";i:1;s:7:"opcao_d";i:2;}
